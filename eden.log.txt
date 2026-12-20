@@ -1,0 +1,300 @@
+[   0.018255] Frontend <Info> yuzu_ps4/main.cpp:1081:main: Eden4 1.0 starting
+[   0.030471] Frontend <Info> yuzu_ps4/main.cpp:1084:main: Host CPU: DG1301SML87HY                                  , AVX=true, AVX2=false, page size=16384
+[   0.031533] Frontend <Info> yuzu_ps4/main.cpp:1087:main: PS4 Pro mode: off, CPUs: 8, CPU clock: 1600 MHz, direct memory: 4608 MiB
+[   0.040505] Frontend <Info> yuzu_ps4/platform.cpp:27:InitializeModules: PS4 module 0x80000010: 0x0
+[   0.043553] Frontend <Info> yuzu_ps4/platform.cpp:27:InitializeModules: PS4 module 0x80000011: 0x0
+[   0.050530] Frontend <Info> yuzu_ps4/platform.cpp:27:InitializeModules: PS4 module 0x80000022: 0x0
+[   0.053494] Frontend <Info> yuzu_ps4/platform.cpp:27:InitializeModules: PS4 module 0x80000024: 0x0
+[   0.056418] Frontend <Info> yuzu_ps4/platform.cpp:27:InitializeModules: PS4 module 0x80000001: 0x0
+[   0.058201] Frontend <Info> yuzu_ps4/platform.cpp:31:InitializeModules: PS4 UserService: 0x0
+[   0.059317] Input <Info> yuzu_ps4/platform.cpp:39:Controller: PS4 Pad initialization: 0x0
+[   0.060398] Input <Info> yuzu_ps4/platform.cpp:52:Open: PS4 controller for user 0x1a17facb in slot 1: handle 0x35f0500
+[   0.080131] Frontend <Info> yuzu_ps4/platform.cpp:142:Display: PS4 launcher display: 1920x1080 ABGR garlic works
+[   0.086291] Frontend <Info> yuzu_ps4/main.cpp:160:ScanGames: PS4 HOME menu: 1 games from 1 sources
+[   0.087588] Frontend <Info> yuzu_ps4/main.cpp:674:Begin: PS4 HOME menu: users
+[   0.087819] Frontend <Info> yuzu_ps4/ui_metadata.cpp:120:Run: PS4 HOME menu: 0 of 1 games have saved icons (the others get theirs when started)
+[   0.103285] Frontend <Info> yuzu_ps4/main.cpp:676:Begin: PS4 HOME menu: sounds
+[   0.106106] Frontend <Info> yuzu_ps4/main.cpp:1024:Launcher: PS4 HOME menu: 1 games, 1 users
+[   0.107209] Frontend <Info> yuzu_ps4/main.cpp:1036:Launcher: PS4 HOME menu: first update
+[   0.108277] Frontend <Info> yuzu_ps4/main.cpp:1046:Launcher: PS4 HOME menu: first render
+[   0.115761] Frontend <Info> yuzu_ps4/main.cpp:1048:Launcher: PS4 HOME menu: first present
+[   0.130149] Frontend <Info> yuzu_ps4/main.cpp:1050:Launcher: PS4 HOME menu: first frame shown
+[  16.524762] Frontend <Info> yuzu_ps4/main.cpp:501:RunGame: Launching /data/EdenPS4/games/The Legend of Zelda Breath of the Wild.nsp
+[  16.525769] Frontend <Info> yuzu_ps4/main.cpp:502:RunGame: PS4 options: docked=0 output=720 player1_type=pro player2_type=pro player3_type=pro player4_type=pro ui_theme=black ui_sounds=on profile=off renderer=vulkan inline_memory=1 direct_table=1 page_reuse=1 regalloc=on 
+[  16.526620] HW.Memory <Info> ./common/ps4_diagnostics.h:64:LogDirectMemory: PS4 before guest RAM: direct memory query=0x0, largest free block=4718592 KiB
+[  16.527526] Input <Info> input_common/drivers/udp_client.cpp:144:UDPClient: Udp Initialization started
+[  16.583900] HW.Memory <Info> common/host_memory.cpp:435:Impl: PS4 guest RAM: 4096 MiB at 0x200010000, software page tables
+[  20.406328] Loader <Info> core/loader/nca.cpp:102:Load: Read heap size 0x6e6f69 bytes from main.npdm
+[  20.436248] Loader <Info> core/file_sys/patch_manager.cpp:199:PatchExeFS: Patching ExeFS for title_id=01007EF00011E000
+[  20.437575] Loader <Info> core/file_sys/patch_manager.cpp:358:PatchExeFS:     ExeFS: LayeredExeFS patches applied successfully
+[  21.290221] Core <Info> dynarmic/backend/x64/block_of_code.cpp:89:alloc: PS4 JIT: 65552 KiB in regular flexible memory at 0x300010000
+[  21.413612] Core <Info> dynarmic/backend/x64/block_of_code.cpp:89:alloc: PS4 JIT: 65552 KiB in regular flexible memory at 0x304014000
+[  21.512448] Core <Info> dynarmic/backend/x64/block_of_code.cpp:89:alloc: PS4 JIT: 65552 KiB in regular flexible memory at 0x308018000
+[  21.612220] Core <Info> dynarmic/backend/x64/block_of_code.cpp:89:alloc: PS4 JIT: 65552 KiB in regular flexible memory at 0x30c01c000
+[  21.694217] Loader <Info> core/file_sys/patch_manager.cpp:475:HasNSOPatch: Querying NSO patch existence for build_id=DB4B66DBF275A8261E2D51375F20C47D9A729537, name=rtld
+[  22.090204] Loader <Info> core/file_sys/patch_manager.cpp:475:HasNSOPatch: Querying NSO patch existence for build_id=2094F152836683A3632C6153FD84AB8, name=main
+[  22.174289] Loader <Info> core/file_sys/patch_manager.cpp:475:HasNSOPatch: Querying NSO patch existence for build_id=9F7E69A5C5E8AA0E61199AC33DD0D2D13717C19, name=subsdk0
+[  22.177452] Loader <Info> core/file_sys/patch_manager.cpp:475:HasNSOPatch: Querying NSO patch existence for build_id=FC3D9AAE8B6769E2D69961C005E239F536805F19, name=subsdk1
+[  22.181493] Loader <Info> core/file_sys/patch_manager.cpp:475:HasNSOPatch: Querying NSO patch existence for build_id=2BA5FCC00BA28CDDA26C792E934949CBB5CBC513, name=subsdk2
+[  22.259119] Loader <Info> core/file_sys/patch_manager.cpp:475:HasNSOPatch: Querying NSO patch existence for build_id=AA72F973A902C24747AF4522EE67EA9A7994C3FB, name=subsdk3
+[  22.393203] Loader <Info> core/file_sys/patch_manager.cpp:475:HasNSOPatch: Querying NSO patch existence for build_id=99D55FB2A2CE9E14BD5D56428EC0397BE46E48EB, name=sdk
+[  22.398442] Loader <Info> core/loader/nca.cpp:121:Load: Set pointer buffer size to 0x8000 bytes for ProgramID 0x01007ef00011e000 (Heap size: 0x6e6f69)
+[  22.399540] Loader <Warning> core/loader/nca.cpp:130:Load: No control data found for program 01007EF00011E000
+[  22.400551] Core <Info> core/core.cpp:351:Load: Loading The Legend of Zelda: Breath of the Wild (01007EF00011E000) ...
+[  22.516495] Render.Vulkan <Info> video_core/vulkan_common/vulkan_device.cpp:1089:GetSuitability: Device doesn't support extension VK_EXT_conditional_rendering
+[  22.517889] Render.Vulkan <Info> video_core/vulkan_common/vulkan_device.cpp:1089:GetSuitability: Device doesn't support extension VK_EXT_conservative_rasterization
+[  22.518820] Render.Vulkan <Info> video_core/vulkan_common/vulkan_device.cpp:1089:GetSuitability: Device doesn't support extension VK_EXT_external_memory_host
+[  22.519739] Render.Vulkan <Info> video_core/vulkan_common/vulkan_device.cpp:1089:GetSuitability: Device doesn't support extension VK_EXT_robustness2
+[  22.520681] Render.Vulkan <Info> video_core/vulkan_common/vulkan_device.cpp:1089:GetSuitability: Device doesn't support extension VK_NV_geometry_shader_passthrough
+[  22.521573] Render.Vulkan <Info> video_core/vulkan_common/vulkan_device.cpp:1089:GetSuitability: Device doesn't support extension VK_NV_viewport_array2
+[  22.522434] Render.Vulkan <Info> video_core/vulkan_common/vulkan_device.cpp:1089:GetSuitability: Device doesn't support extension VK_NV_viewport_swizzle
+[  22.523297] Render.Vulkan <Info> video_core/vulkan_common/vulkan_device.cpp:1178:GetSuitability: Device doesn't support feature indexTypeUint8
+[  22.524163] Render.Vulkan <Info> video_core/vulkan_common/vulkan_device.cpp:1178:GetSuitability: Device doesn't support feature shaderFloat16
+[  22.525126] Render.Vulkan <Info> video_core/vulkan_common/vulkan_device.cpp:1677:CollectPhysicalMemoryInfo: PS4 GPU memory budget: 511 MiB of free direct memory
+[  22.526037] Render.Vulkan <Warning> video_core/vulkan_common/vulkan_device.cpp:637:Device: AMD GCN4 and earlier have broken VK_EXT_sampler_filter_minmax
+[  22.860561] Render.Vulkan <Info> video_core/renderer_vulkan/vk_swapchain_ps4.cpp:170:Create: PS4 display: loading screen shown until the first game frame
+[  22.863299] Render.Vulkan <Info> video_core/renderer_vulkan/vk_swapchain_ps4.cpp:174:Create: PS4 RADV display ready: 1280x720, 3 buffers, pitch 1280
+[  25.079779] HW.GPU <Info> ./video_core/texture_cache/texture_cache.h:81:TextureCache: PS4 texture cache GC: minimum 153 MiB, expected 255 MiB, critical 358 MiB
+[  25.141404] Render.Vulkan <Info> video_core/renderer_vulkan/vk_pipeline_cache.cpp:506:PipelineCache: DynamicState setting value: 2
+[  25.143269] Render.Vulkan <Info> video_core/renderer_vulkan/renderer_vulkan.cpp:293:Report: Driver: radv 26.0.8
+[  25.144181] Render.Vulkan <Info> video_core/renderer_vulkan/renderer_vulkan.cpp:294:Report: Device: AMD Liverpool (PS4) (RADV BONAIRE)
+[  25.145042] Render.Vulkan <Info> video_core/renderer_vulkan/renderer_vulkan.cpp:295:Report: Vulkan: 1.3.335
+[  25.145897] Render.Vulkan <Info> video_core/renderer_vulkan/renderer_vulkan.cpp:296:Report: Available VRAM: 0.50 GiB
+[  25.152420] Service <Error> core/hle/service/sockets/bsd.cpp:1143:BSD_USA: Network isn't initialized
+[  25.167363] Service <Error> core/hle/service/sockets/bsd.cpp:1143:BSD_USA: Network isn't initialized
+[  25.171483] Core <Info> core/game_settings.cpp:137:LoadOverrides: Applied game settings for title ID 01007EF00011E000 on OS 7, GPU vendor 1 (RADV)
+[  25.213578] Service <Error> core/hle/service/sockets/bsd.cpp:1143:BSD_USA: Network isn't initialized
+[  25.254766] Frontend <Info> yuzu_ps4/main.cpp:545:RunGame: PS4 HOME menu: saved "The Legend of Zelda: Breath of the Wild" (01007EF00011E000, icon 94473 bytes)
+[  25.256804] Frontend <Info> yuzu_ps4/main.cpp:552:RunGame: Emulation running; L3 + R3 + Options requests shutdown
+[  25.282924] HW.Memory <Info> ./common/ps4_diagnostics.h:64:LogDirectMemory: PS4 after renderer startup: direct memory query=0x0, largest free block=485360 KiB
+[  25.546342] Service.SET <Info> core/hle/service/set/system_settings_server.cpp:520:GetExternalSteadyClockSourceId: called, clock_source_id=00000000-0000-0000-0000-000000000000
+[  25.547923] Service.SET <Info> core/hle/service/set/system_settings_server.cpp:527:SetExternalSteadyClockSourceId: called, clock_source_id=f8de15b1-403d-bdbb-5f8a-fcac194d3a68
+[  25.570371] Service.SET <Info> core/hle/service/set/system_settings_server.cpp:536:GetUserSystemClockContext: called
+[  25.575253] Service.SET <Info> core/hle/service/set/system_settings_server.cpp:923:GetNetworkSystemClockContext: called
+[  25.577243] Service.SET <Info> core/hle/service/set/system_settings_server.cpp:941:IsUserSystemClockAutomaticCorrectionEnabled: called, out_automatic_correction_enabled=true
+[  25.579119] Service.SET <Info> core/hle/service/set/system_settings_server.cpp:1371:GetUserSystemClockAutomaticCorrectionUpdatedTime: called
+[  25.580623] Service.SET <Info> core/hle/service/set/system_settings_server.cpp:897:GetDeviceTimeZoneLocationName: called
+[  25.581662] Service.SET <Info> core/hle/service/set/system_settings_server.cpp:905:SetDeviceTimeZoneLocationName: called
+[  25.695593] Service.SET <Info> core/hle/service/set/system_settings_server.cpp:1362:SetDeviceTimeZoneLocationUpdatedTime: called
+[  25.699506] Service.SET <Info> core/hle/service/set/system_settings_server.cpp:1354:GetDeviceTimeZoneLocationUpdatedTime: called
+[  25.702570] Service.SET <Info> core/hle/service/set/system_settings_server.cpp:544:SetUserSystemClockContext: called
+[  25.703871] Input <Error> ./common/input.h:513:CreateDevice: Unknown engine name: joycon
+[  25.725604] Service.SET <Info> core/hle/service/set/system_settings_server.cpp:931:SetNetworkSystemClockContext: called
+[  25.728905] Input <Error> ./common/input.h:513:CreateDevice: Unknown engine name: joycon
+[  25.730675] Service.SET <Info> core/hle/service/set/system_settings_server.cpp:951:SetUserSystemClockAutomaticCorrectionEnabled: called, out_automatic_correction_enabled=true
+[  25.731509] Input <Warning> hid_core/frontend/emulated_console.cpp:49:SetTouchParams: touch_from_button_maps is unset by frontend config
+[  25.735962] Service.SET <Info> core/hle/service/set/system_settings_server.cpp:1379:SetUserSystemClockAutomaticCorrectionUpdatedTime: called
+[  28.055356] Service.SET <Info> core/hle/service/set/system_settings_server.cpp:665:GetVibrationMasterVolume: called, vibration_master_volume=1
+[  29.457821] Service.VI <Warning> core/hle/service/vi/application_display_service.cpp:81:GetManagerDisplayService: (STUBBED) called
+[  29.531422] Service.AM <Info> core/hle/service/am/service/window_controller.cpp:38:GetAppletResourceUserId: called
+[  29.559479] Service.AM <Info> core/hle/service/am/service/window_controller.cpp:57:AcquireForegroundRights: called
+[  29.563279] Service.AM <Info> core/hle/service/am/service/self_controller.cpp:189:SetFocusHandlingMode: called, notify=false background=false suspend=true
+[  31.120285] Core <Info> dynarmic/backend/x64/block_of_code.cpp:372:PS4LogStats: PS4 JIT 0x300014000: 5000 blocks, translate 921 ms, optimize 94 ms, emit 708 ms (mprotect 65 ms), 1 cache clears, 9805 ms since cache start
+[  32.147170] Service.AM <Info> core/hle/service/am/service/self_controller.cpp:200:SetRestartMessageEnabled: called, enabled=true
+[  32.151701] Service.AM <Info> core/hle/service/am/service/self_controller.cpp:171:SetOperationModeChangedNotification: called, enabled=true
+[  32.155160] Service.AM <Info> core/hle/service/am/service/self_controller.cpp:180:SetPerformanceModeChangedNotification: called, enabled=true
+[  32.195262] Core <Info> dynarmic/backend/x64/block_of_code.cpp:372:PS4LogStats: PS4 JIT 0x300014000: 10000 blocks, translate 1019 ms, optimize 208 ms, emit 1462 ms (mprotect 131 ms), 1 cache clears, 10880 ms since cache start
+[  32.239640] Loader <Info> core/file_sys/patch_manager.cpp:610:PatchRomFS: Patching RomFS for title_id=01007EF00011E000, type=01
+[  32.306640] Service.FS <Warning> core/hle/service/filesystem/fsp/fsp_srv.cpp:547:OpenPatchDataStorageByCurrentProcess: (STUBBED) called with storage_id=53, title_id=0000000000000000
+[  32.325554] Service.FS <Warning> core/hle/service/filesystem/fsp/fsp_srv.cpp:547:OpenPatchDataStorageByCurrentProcess: (STUBBED) called with storage_id=03, title_id=0000000000000000
+[  32.465506] Service.NVDRV <Warning> core/hle/service/nvdrv/nvdrv_interface.cpp:158:Initialize: (STUBBED) called
+[  32.512324] Service.NVDRV <Warning> core/hle/service/nvdrv/nvdrv_interface.cpp:215:SetAruid: (STUBBED) called, pid=0x51
+[  32.550188] Service.VI <Warning> core/hle/service/vi/application_display_service.cpp:81:GetManagerDisplayService: (STUBBED) called
+[  32.555553] Service.VI <Warning> core/hle/service/vi/application_display_service.cpp:74:GetSystemDisplayService: (STUBBED) called
+[  32.560557] Service.VI <Warning> core/hle/service/vi/application_display_service.cpp:68:GetRelayService: (STUBBED) called
+[  32.586976] Service.AM <Info> core/hle/service/am/service/self_controller.cpp:263:CreateManagedDisplayLayer: called
+[  32.937254] Service.NVDRV <Warning> core/hle/service/nvdrv/devices/nvhost_gpu.cpp:165:SetErrorNotifier: (STUBBED) called, offset=0, size=1000, mem=10
+[  32.941242] Service.NVDRV <Info> core/hle/service/nvdrv/devices/nvhost_gpu.cpp:171:SetChannelPriority: called, priority=64
+[  32.949725] Core <Info> dynarmic/backend/x64/block_of_code.cpp:372:PS4LogStats: PS4 JIT 0x300014000: 15000 blocks, translate 1066 ms, optimize 261 ms, emit 1822 ms (mprotect 196 ms), 1 cache clears, 11634 ms since cache start
+[  33.208239] Service.SET <Info> core/hle/service/set/system_settings_server.cpp:1428:GetTouchScreenMode: called, touch_screen_mode=1
+[  33.235284] Service.HID <Info> hid_core/frontend/emulated_controller.cpp:1330:SetPollingMode: Set polling mode 0, device_index=3
+[  33.443493] Service.NS <Info> core/hle/service/ns/read_only_application_control_data_interface.cpp:192:GetApplicationDesiredLanguage: called with supported_languages=00000000
+[  33.461205] Service.NS <Info> core/hle/service/ns/read_only_application_control_data_interface.cpp:192:GetApplicationDesiredLanguage: called with supported_languages=00000000
+[  33.504476] Service.ACC <Warning> core/hle/service/acc/acc.cpp:982:InitializeApplicationInfoBase: ApplicationInfo init required
+[  33.509027] Service.AM <Info> core/hle/service/am/service/application_functions.cpp:136:PopLaunchParameter: called, kind=2
+[  33.609050] Core <Info> dynarmic/backend/x64/block_of_code.cpp:372:PS4LogStats: PS4 JIT 0x300014000: 20000 blocks, translate 1116 ms, optimize 318 ms, emit 2216 ms (mprotect 261 ms), 1 cache clears, 12293 ms since cache start
+[  35.284812] Frontend <Info> yuzu_ps4/main.cpp:606:RunGame: PS4 progress: composites=0, flips=0, audio buffers=0, pad=true, stage=waiting for guest display, overflow heap=0 MiB, memory callbacks=124585
+[  35.417273] HW.Memory <Info> ./common/ps4_diagnostics.h:64:LogDirectMemory: PS4 heartbeat: direct memory query=0x0, largest free block=485360 KiB
+[  35.422342] Frontend <Info> yuzu_ps4/main.cpp:610:RunGame: PS4 performance: game 0.0 fps, emulation speed 100%, frame time -nan ms
+[  39.074461] Core <Info> dynarmic/backend/x64/block_of_code.cpp:372:PS4LogStats: PS4 JIT 0x300014000: 25000 blocks, translate 1165 ms, optimize 376 ms, emit 2609 ms (mprotect 329 ms), 1 cache clears, 17759 ms since cache start
+[  40.762959] Core <Info> dynarmic/backend/x64/block_of_code.cpp:372:PS4LogStats: PS4 JIT 0x300014000: 30000 blocks, translate 1219 ms, optimize 437 ms, emit 2996 ms (mprotect 393 ms), 1 cache clears, 19447 ms since cache start
+[  45.435772] Frontend <Info> yuzu_ps4/main.cpp:606:RunGame: PS4 progress: composites=0, flips=0, audio buffers=0, pad=true, stage=waiting for guest display, overflow heap=140 MiB, memory callbacks=132659
+[  45.437617] HW.Memory <Info> ./common/ps4_diagnostics.h:64:LogDirectMemory: PS4 heartbeat: direct memory query=0x0, largest free block=485360 KiB
+[  45.438617] Frontend <Info> yuzu_ps4/main.cpp:610:RunGame: PS4 performance: game 0.0 fps, emulation speed 100%, frame time -nan ms
+[  47.139924] Core <Info> dynarmic/backend/x64/block_of_code.cpp:372:PS4LogStats: PS4 JIT 0x300014000: 35000 blocks, translate 1271 ms, optimize 498 ms, emit 3394 ms (mprotect 458 ms), 1 cache clears, 25824 ms since cache start
+[  48.381110] Core <Info> dynarmic/backend/x64/block_of_code.cpp:372:PS4LogStats: PS4 JIT 0x300014000: 40000 blocks, translate 1334 ms, optimize 570 ms, emit 3882 ms (mprotect 523 ms), 1 cache clears, 27066 ms since cache start
+[  49.744866] Core <Info> dynarmic/backend/x64/block_of_code.cpp:372:PS4LogStats: PS4 JIT 0x300014000: 45000 blocks, translate 1392 ms, optimize 637 ms, emit 4323 ms (mprotect 589 ms), 1 cache clears, 28429 ms since cache start
+[  51.315264] Audio.Sink <Info> audio_core/sink/ps4_sink.cpp:32:PS4SinkStream: PS4 AudioOut opened: port=536870919, 48000 Hz stereo, 2 guest channels
+[  51.317381] Audio.Sink <Info> audio_core/sink/ps4_sink.cpp:32:PS4SinkStream: PS4 AudioOut opened: port=536870918, 48000 Hz stereo, 2 guest channels
+[  51.376961] Audio.Sink <Info> audio_core/sink/ps4_sink.cpp:82:Output: PS4 first audio buffer submitted
+[  52.286858] Core <Info> dynarmic/backend/x64/block_of_code.cpp:372:PS4LogStats: PS4 JIT 0x300014000: 50000 blocks, translate 1445 ms, optimize 697 ms, emit 4747 ms (mprotect 660 ms), 1 cache clears, 30971 ms since cache start
+[  55.033861] Core <Info> dynarmic/backend/x64/block_of_code.cpp:372:PS4LogStats: PS4 JIT 0x300014000: 55000 blocks, translate 1503 ms, optimize 764 ms, emit 5193 ms (mprotect 728 ms), 1 cache clears, 33718 ms since cache start
+[  55.439914] Frontend <Info> yuzu_ps4/main.cpp:606:RunGame: PS4 progress: composites=0, flips=0, audio buffers=191, pad=true, stage=waiting for guest display, overflow heap=140 MiB, memory callbacks=283910
+[  55.502686] HW.Memory <Info> ./common/ps4_diagnostics.h:64:LogDirectMemory: PS4 heartbeat: direct memory query=0x0, largest free block=485360 KiB
+[  55.503733] Frontend <Info> yuzu_ps4/main.cpp:610:RunGame: PS4 performance: game 0.0 fps, emulation speed 100%, frame time -nan ms
+[  55.866243] Service.FS <Info> core/hle/service/filesystem/fsp/fsp_srv.cpp:273:OpenSaveDataFileSystem: called.
+[  55.878273] Service.NFC <Info> core/hle/service/nfc/nfc_interface.cpp:35:Initialize: called
+[  56.093925] Service.HID <Info> hid_core/frontend/emulated_controller.cpp:1330:SetPollingMode: Set polling mode 2, device_index=1
+[  56.232520] Service.SET <Info> core/hle/service/set/system_settings_server.cpp:1063:GetNfcEnableFlag: called, nfc_enable_flag=true
+[  56.235026] Core <Info> dynarmic/backend/x64/block_of_code.cpp:372:PS4LogStats: PS4 JIT 0x304018000: 5000 blocks, translate 46 ms, optimize 54 ms, emit 444 ms (mprotect 74 ms), 1 cache clears, 34820 ms since cache start
+[  56.383923] Service.SET <Info> core/hle/service/set/system_settings_server.cpp:1063:GetNfcEnableFlag: called, nfc_enable_flag=true
+[  56.390877] Service.SET <Info> core/hle/service/set/system_settings_server.cpp:1063:GetNfcEnableFlag: called, nfc_enable_flag=true
+[  56.396946] Service.SET <Info> core/hle/service/set/system_settings_server.cpp:1063:GetNfcEnableFlag: called, nfc_enable_flag=true
+[  56.645655] Core <Info> dynarmic/backend/x64/block_of_code.cpp:372:PS4LogStats: PS4 JIT 0x300014000: 60000 blocks, translate 1560 ms, optimize 830 ms, emit 5652 ms (mprotect 800 ms), 1 cache clears, 35330 ms since cache start
+[  59.432584] Core <Info> dynarmic/backend/x64/block_of_code.cpp:372:PS4LogStats: PS4 JIT 0x300014000: 65000 blocks, translate 1612 ms, optimize 889 ms, emit 6059 ms (mprotect 867 ms), 1 cache clears, 38117 ms since cache start
+[  60.197594] Core <Info> dynarmic/backend/x64/block_of_code.cpp:372:PS4LogStats: PS4 JIT 0x300014000: 70000 blocks, translate 1669 ms, optimize 962 ms, emit 6570 ms (mprotect 933 ms), 1 cache clears, 38882 ms since cache start
+[  61.634487] Core <Info> dynarmic/backend/x64/block_of_code.cpp:372:PS4LogStats: PS4 JIT 0x300014000: 75000 blocks, translate 1728 ms, optimize 1031 ms, emit 7026 ms (mprotect 1000 ms), 1 cache clears, 40319 ms since cache start
+[  62.374381] Core <Info> dynarmic/backend/x64/block_of_code.cpp:372:PS4LogStats: PS4 JIT 0x300014000: 80000 blocks, translate 1780 ms, optimize 1093 ms, emit 7448 ms (mprotect 1068 ms), 1 cache clears, 41059 ms since cache start
+[  62.908939] Core <Info> dynarmic/backend/x64/block_of_code.cpp:372:PS4LogStats: PS4 JIT 0x300014000: 85000 blocks, translate 1820 ms, optimize 1142 ms, emit 7766 ms (mprotect 1133 ms), 1 cache clears, 41593 ms since cache start
+[  63.710818] Core <Info> dynarmic/backend/x64/block_of_code.cpp:372:PS4LogStats: PS4 JIT 0x300014000: 90000 blocks, translate 1875 ms, optimize 1209 ms, emit 8218 ms (mprotect 1203 ms), 1 cache clears, 42395 ms since cache start
+[  65.075002] Core <Info> dynarmic/backend/x64/block_of_code.cpp:372:PS4LogStats: PS4 JIT 0x300014000: 95000 blocks, translate 1923 ms, optimize 1262 ms, emit 8617 ms (mprotect 1273 ms), 2 cache clears, 43759 ms since cache start
+[  65.505800] Frontend <Info> yuzu_ps4/main.cpp:606:RunGame: PS4 progress: composites=0, flips=0, audio buffers=663, pad=true, stage=waiting for guest display, overflow heap=140 MiB, memory callbacks=443499
+[  65.507200] HW.Memory <Info> ./common/ps4_diagnostics.h:64:LogDirectMemory: PS4 heartbeat: direct memory query=0x0, largest free block=485360 KiB
+[  65.508368] Frontend <Info> yuzu_ps4/main.cpp:610:RunGame: PS4 performance: game 0.0 fps, emulation speed 100%, frame time -nan ms
+[  65.623039] Core <Info> dynarmic/backend/x64/block_of_code.cpp:372:PS4LogStats: PS4 JIT 0x300014000: 100000 blocks, translate 1970 ms, optimize 1314 ms, emit 8978 ms (mprotect 1341 ms), 2 cache clears, 44307 ms since cache start
+[  65.904161] Core <Info> dynarmic/backend/x64/block_of_code.cpp:372:PS4LogStats: PS4 JIT 0x304018000: 10000 blocks, translate 94 ms, optimize 110 ms, emit 832 ms (mprotect 150 ms), 1 cache clears, 44489 ms since cache start
+[  66.854345] Core <Info> dynarmic/backend/x64/block_of_code.cpp:372:PS4LogStats: PS4 JIT 0x300014000: 105000 blocks, translate 2026 ms, optimize 1386 ms, emit 9494 ms (mprotect 1426 ms), 2 cache clears, 45539 ms since cache start
+[  66.862235] Render.Vulkan <Info> video_core/renderer_vulkan/renderer_vulkan.cpp:212:Composite: PS4 composite 1: 1 guest layers
+[  66.863479] Render.Vulkan <Info> video_core/renderer_vulkan/renderer_vulkan.cpp:215:Composite: PS4 guest layer: 1920x1080, stride=1920, format=1
+[  67.076964] Render.Vulkan <Info> video_core/renderer_vulkan/vk_swapchain_ps4.cpp:233:Present: PS4 VideoOut flip 1 submitted: buffer=1, argument=2, queued on the GPU
+[  67.078412] HW.Memory <Info> ./common/ps4_diagnostics.h:64:LogDirectMemory: PS4 display flip: direct memory query=0x0, largest free block=434944 KiB
+[  67.079444] Render.Vulkan <Info> video_core/renderer_vulkan/vk_staging_buffer_pool.cpp:182:TickFrame: PS4 GPU memory: staging buffers 0 MiB, largest free direct block 424 MiB
+[  67.194254] Service.AM <Warning> core/hle/service/am/service/application_functions.cpp:343:NotifyRunning: (STUBBED) called
+[  67.453007] Render.Vulkan <Info> video_core/renderer_vulkan/renderer_vulkan.cpp:212:Composite: PS4 composite 2: 1 guest layers
+[  67.454488] Render.Vulkan <Info> video_core/renderer_vulkan/renderer_vulkan.cpp:215:Composite: PS4 guest layer: 1920x1080, stride=1920, format=1
+[  67.495739] Render.Vulkan <Info> video_core/renderer_vulkan/vk_swapchain_ps4.cpp:233:Present: PS4 VideoOut flip 2 submitted: buffer=2, argument=3, queued on the GPU
+[  67.497590] HW.Memory <Info> ./common/ps4_diagnostics.h:64:LogDirectMemory: PS4 display flip: direct memory query=0x0, largest free block=418416 KiB
+[  67.756714] Core <Info> dynarmic/backend/x64/block_of_code.cpp:372:PS4LogStats: PS4 JIT 0x300014000: 110000 blocks, translate 2080 ms, optimize 1448 ms, emit 9947 ms (mprotect 1507 ms), 2 cache clears, 46441 ms since cache start
+[  67.928262] Render.Vulkan <Info> video_core/renderer_vulkan/renderer_vulkan.cpp:212:Composite: PS4 composite 3: 1 guest layers
+[  67.934187] Render.Vulkan <Info> video_core/renderer_vulkan/renderer_vulkan.cpp:215:Composite: PS4 guest layer: 1920x1080, stride=1920, format=1
+[  67.968160] Render.Vulkan <Info> video_core/renderer_vulkan/vk_swapchain_ps4.cpp:233:Present: PS4 VideoOut flip 3 submitted: buffer=0, argument=4, queued on the GPU
+[  67.969462] HW.Memory <Info> ./common/ps4_diagnostics.h:64:LogDirectMemory: PS4 display flip: direct memory query=0x0, largest free block=418336 KiB
+[  68.085001] Core <Info> dynarmic/backend/x64/block_of_code.cpp:372:PS4LogStats: PS4 JIT 0x30801c000: 5000 blocks, translate 53 ms, optimize 68 ms, emit 574 ms (mprotect 88 ms), 1 cache clears, 46571 ms since cache start
+[  68.159751] Service.NFC <Info> core/hle/service/nfc/nfc_interface.cpp:51:Finalize: called
+[  68.248512] Service.HID <Info> hid_core/frontend/emulated_controller.cpp:1330:SetPollingMode: Set polling mode 0, device_index=1
+[  68.323604] Service.NFC <Info> core/hle/service/nfc/nfc_interface.cpp:35:Initialize: called
+[  68.324886] Service.HID <Info> hid_core/frontend/emulated_controller.cpp:1330:SetPollingMode: Set polling mode 2, device_index=1
+[  68.500387] Service.SET <Info> core/hle/service/set/system_settings_server.cpp:1063:GetNfcEnableFlag: called, nfc_enable_flag=true
+[  68.653892] Service.SET <Info> core/hle/service/set/system_settings_server.cpp:1063:GetNfcEnableFlag: called, nfc_enable_flag=true
+[  68.659941] Service.SET <Info> core/hle/service/set/system_settings_server.cpp:1063:GetNfcEnableFlag: called, nfc_enable_flag=true
+[  68.666443] Service.SET <Info> core/hle/service/set/system_settings_server.cpp:1063:GetNfcEnableFlag: called, nfc_enable_flag=true
+[  69.581814] Core <Info> dynarmic/backend/x64/block_of_code.cpp:372:PS4LogStats: PS4 JIT 0x304018000: 15000 blocks, translate 151 ms, optimize 184 ms, emit 1389 ms (mprotect 246 ms), 1 cache clears, 48167 ms since cache start
+[  70.951238] Core <Info> dynarmic/backend/x64/block_of_code.cpp:372:PS4LogStats: PS4 JIT 0x304018000: 20000 blocks, translate 206 ms, optimize 248 ms, emit 1831 ms (mprotect 330 ms), 1 cache clears, 49536 ms since cache start
+[  72.274278] Core <Info> dynarmic/backend/x64/block_of_code.cpp:372:PS4LogStats: PS4 JIT 0x304018000: 25000 blocks, translate 266 ms, optimize 315 ms, emit 2291 ms (mprotect 408 ms), 1 cache clears, 50859 ms since cache start
+[  73.004309] Core <Info> dynarmic/backend/x64/block_of_code.cpp:372:PS4LogStats: PS4 JIT 0x300014000: 115000 blocks, translate 2136 ms, optimize 1517 ms, emit 10445 ms (mprotect 1603 ms), 2 cache clears, 51689 ms since cache start
+[  73.374539] Core <Info> dynarmic/backend/x64/block_of_code.cpp:372:PS4LogStats: PS4 JIT 0x304018000: 30000 blocks, translate 319 ms, optimize 376 ms, emit 2713 ms (mprotect 483 ms), 1 cache clears, 51959 ms since cache start
+[  74.745317] Core <Info> dynarmic/backend/x64/block_of_code.cpp:372:PS4LogStats: PS4 JIT 0x300014000: 120000 blocks, translate 2200 ms, optimize 1594 ms, emit 10993 ms (mprotect 1700 ms), 2 cache clears, 53430 ms since cache start
+[  75.142714] Core <Info> dynarmic/backend/x64/block_of_code.cpp:372:PS4LogStats: PS4 JIT 0x304018000: 35000 blocks, translate 378 ms, optimize 446 ms, emit 3225 ms (mprotect 577 ms), 1 cache clears, 53727 ms since cache start
+[  75.510935] Frontend <Info> yuzu_ps4/main.cpp:606:RunGame: PS4 progress: composites=208, flips=208, audio buffers=1132, pad=true, stage=waiting for next guest display, overflow heap=140 MiB, memory callbacks=989457
+[  75.515814] HW.Memory <Info> ./common/ps4_diagnostics.h:64:LogDirectMemory: PS4 heartbeat: direct memory query=0x0, largest free block=417600 KiB
+[  75.516931] Frontend <Info> yuzu_ps4/main.cpp:610:RunGame: PS4 performance: game 10.4 fps, emulation speed 100%, frame time 241.9 ms
+[  76.059856] Core <Info> dynarmic/backend/x64/block_of_code.cpp:372:PS4LogStats: PS4 JIT 0x300014000: 125000 blocks, translate 2261 ms, optimize 1665 ms, emit 11501 ms (mprotect 1797 ms), 2 cache clears, 54744 ms since cache start
+[  76.263410] Render.Vulkan <Info> video_core/renderer_vulkan/vk_staging_buffer_pool.cpp:182:TickFrame: PS4 GPU memory: staging buffers 0 MiB, largest free direct block 407 MiB
+[  77.901416] Core <Info> dynarmic/backend/x64/block_of_code.cpp:372:PS4LogStats: PS4 JIT 0x304018000: 40000 blocks, translate 437 ms, optimize 514 ms, emit 3717 ms (mprotect 670 ms), 1 cache clears, 56486 ms since cache start
+[  78.099424] Core <Info> dynarmic/backend/x64/block_of_code.cpp:372:PS4LogStats: PS4 JIT 0x300014000: 130000 blocks, translate 2320 ms, optimize 1730 ms, emit 11972 ms (mprotect 1894 ms), 2 cache clears, 56784 ms since cache start
+[  80.516413] Core <Info> dynarmic/backend/x64/block_of_code.cpp:372:PS4LogStats: PS4 JIT 0x300014000: 135000 blocks, translate 2381 ms, optimize 1799 ms, emit 12482 ms (mprotect 1994 ms), 2 cache clears, 59201 ms since cache start
+[  80.559925] Core <Info> dynarmic/backend/x64/block_of_code.cpp:372:PS4LogStats: PS4 JIT 0x30801c000: 10000 blocks, translate 113 ms, optimize 144 ms, emit 1125 ms (mprotect 193 ms), 1 cache clears, 59046 ms since cache start
+[  81.500391] Core <Info> dynarmic/backend/x64/block_of_code.cpp:372:PS4LogStats: PS4 JIT 0x30801c000: 15000 blocks, translate 176 ms, optimize 217 ms, emit 1645 ms (mprotect 277 ms), 1 cache clears, 59986 ms since cache start
+[  83.957619] Core <Info> dynarmic/backend/x64/block_of_code.cpp:372:PS4LogStats: PS4 JIT 0x30801c000: 20000 blocks, translate 231 ms, optimize 280 ms, emit 2080 ms (mprotect 355 ms), 1 cache clears, 62443 ms since cache start
+[  85.015229] Core <Info> dynarmic/backend/x64/block_of_code.cpp:372:PS4LogStats: PS4 JIT 0x30801c000: 25000 blocks, translate 291 ms, optimize 347 ms, emit 2674 ms (mprotect 509 ms), 1 cache clears, 63501 ms since cache start
+[  85.522912] Frontend <Info> yuzu_ps4/main.cpp:606:RunGame: PS4 progress: composites=504, flips=504, audio buffers=1601, pad=true, stage=waiting for next guest display, overflow heap=172 MiB, memory callbacks=1892341
+[  85.524359] HW.Memory <Info> ./common/ps4_diagnostics.h:64:LogDirectMemory: PS4 heartbeat: direct memory query=0x0, largest free block=417600 KiB
+[  85.525500] Frontend <Info> yuzu_ps4/main.cpp:610:RunGame: PS4 performance: game 25.2 fps, emulation speed 100%, frame time 33.8 ms
+[  85.768872] Core <Info> dynarmic/backend/x64/block_of_code.cpp:372:PS4LogStats: PS4 JIT 0x30801c000: 30000 blocks, translate 346 ms, optimize 409 ms, emit 3120 ms (mprotect 586 ms), 1 cache clears, 64254 ms since cache start
+[  86.279299] Render.Vulkan <Info> video_core/renderer_vulkan/vk_staging_buffer_pool.cpp:182:TickFrame: PS4 GPU memory: staging buffers 0 MiB, largest free direct block 407 MiB
+[  93.501880] Core <Info> dynarmic/backend/x64/block_of_code.cpp:372:PS4LogStats: PS4 JIT 0x300014000: 140000 blocks, translate 2440 ms, optimize 1867 ms, emit 12966 ms (mprotect 2079 ms), 2 cache clears, 72186 ms since cache start
+[  94.975227] Core <Info> dynarmic/backend/x64/block_of_code.cpp:372:PS4LogStats: PS4 JIT 0x300014000: 145000 blocks, translate 2499 ms, optimize 1933 ms, emit 13412 ms (mprotect 2155 ms), 2 cache clears, 73660 ms since cache start
+[  95.532842] Frontend <Info> yuzu_ps4/main.cpp:606:RunGame: PS4 progress: composites=791, flips=791, audio buffers=2070, pad=true, stage=waiting for next guest display, overflow heap=204 MiB, memory callbacks=2622928
+[  95.534323] HW.Memory <Info> ./common/ps4_diagnostics.h:64:LogDirectMemory: PS4 heartbeat: direct memory query=0x0, largest free block=417600 KiB
+[  95.535520] Frontend <Info> yuzu_ps4/main.cpp:610:RunGame: PS4 performance: game 29.1 fps, emulation speed 100%, frame time 34.9 ms
+[  95.746713] Core <Info> dynarmic/backend/x64/block_of_code.cpp:372:PS4LogStats: PS4 JIT 0x304018000: 45000 blocks, translate 494 ms, optimize 583 ms, emit 4406 ms (mprotect 832 ms), 1 cache clears, 74331 ms since cache start
+[  95.890934] Core <Info> dynarmic/backend/x64/block_of_code.cpp:372:PS4LogStats: PS4 JIT 0x30801c000: 35000 blocks, translate 406 ms, optimize 484 ms, emit 3773 ms (mprotect 899 ms), 1 cache clears, 74377 ms since cache start
+[  96.263341] Render.Vulkan <Info> video_core/renderer_vulkan/vk_staging_buffer_pool.cpp:182:TickFrame: PS4 GPU memory: staging buffers 0 MiB, largest free direct block 407 MiB
+[  96.984487] Core <Info> dynarmic/backend/x64/block_of_code.cpp:372:PS4LogStats: PS4 JIT 0x300014000: 150000 blocks, translate 2555 ms, optimize 2003 ms, emit 13989 ms (mprotect 2361 ms), 2 cache clears, 75669 ms since cache start
+[ 105.038029] Core <Info> dynarmic/backend/x64/block_of_code.cpp:372:PS4LogStats: PS4 JIT 0x300014000: 155000 blocks, translate 2611 ms, optimize 2065 ms, emit 14433 ms (mprotect 2446 ms), 2 cache clears, 83722 ms since cache start
+[ 105.540813] Frontend <Info> yuzu_ps4/main.cpp:606:RunGame: PS4 progress: composites=1083, flips=1083, audio buffers=2540, pad=true, stage=waiting for next guest display, overflow heap=204 MiB, memory callbacks=3356103
+[ 105.541993] HW.Memory <Info> ./common/ps4_diagnostics.h:64:LogDirectMemory: PS4 heartbeat: direct memory query=0x0, largest free block=417504 KiB
+[ 105.543168] Frontend <Info> yuzu_ps4/main.cpp:610:RunGame: PS4 performance: game 28.9 fps, emulation speed 100%, frame time 34.2 ms
+[ 106.279330] Render.Vulkan <Info> video_core/renderer_vulkan/vk_staging_buffer_pool.cpp:182:TickFrame: PS4 GPU memory: staging buffers 0 MiB, largest free direct block 407 MiB
+[ 114.648144] Core <Info> dynarmic/backend/x64/block_of_code.cpp:372:PS4LogStats: PS4 JIT 0x304018000: 50000 blocks, translate 550 ms, optimize 651 ms, emit 4886 ms (mprotect 914 ms), 1 cache clears, 93233 ms since cache start
+[ 115.544829] Frontend <Info> yuzu_ps4/main.cpp:606:RunGame: PS4 progress: composites=1362, flips=1362, audio buffers=3009, pad=true, stage=waiting for next guest display, overflow heap=204 MiB, memory callbacks=4373342
+[ 115.561077] HW.Memory <Info> ./common/ps4_diagnostics.h:64:LogDirectMemory: PS4 heartbeat: direct memory query=0x0, largest free block=417504 KiB
+[ 115.562238] Frontend <Info> yuzu_ps4/main.cpp:610:RunGame: PS4 performance: game 28.5 fps, emulation speed 100%, frame time 35.9 ms
+[ 116.279325] Render.Vulkan <Info> video_core/renderer_vulkan/vk_staging_buffer_pool.cpp:182:TickFrame: PS4 GPU memory: staging buffers 0 MiB, largest free direct block 407 MiB
+[ 123.000411] Core <Info> dynarmic/backend/x64/block_of_code.cpp:372:PS4LogStats: PS4 JIT 0x30801c000: 40000 blocks, translate 462 ms, optimize 556 ms, emit 4316 ms (mprotect 1007 ms), 1 cache clears, 101486 ms since cache start
+[ 123.283427] Core <Info> dynarmic/backend/x64/block_of_code.cpp:372:PS4LogStats: PS4 JIT 0x304018000: 55000 blocks, translate 605 ms, optimize 723 ms, emit 5440 ms (mprotect 1017 ms), 1 cache clears, 101868 ms since cache start
+[ 123.290734] Core <Info> dynarmic/backend/x64/block_of_code.cpp:372:PS4LogStats: PS4 JIT 0x300014000: 160000 blocks, translate 2667 ms, optimize 2133 ms, emit 14948 ms (mprotect 2550 ms), 2 cache clears, 101975 ms since cache start
+[ 124.957300] Core <Info> dynarmic/backend/x64/block_of_code.cpp:372:PS4LogStats: PS4 JIT 0x300014000: 165000 blocks, translate 2731 ms, optimize 2208 ms, emit 15507 ms (mprotect 2636 ms), 2 cache clears, 103642 ms since cache start
+[ 125.564879] Frontend <Info> yuzu_ps4/main.cpp:606:RunGame: PS4 progress: composites=1599, flips=1599, audio buffers=3478, pad=true, stage=waiting for next guest display, overflow heap=204 MiB, memory callbacks=5226349
+[ 125.566252] HW.Memory <Info> ./common/ps4_diagnostics.h:64:LogDirectMemory: PS4 heartbeat: direct memory query=0x0, largest free block=417504 KiB
+[ 125.567319] Frontend <Info> yuzu_ps4/main.cpp:610:RunGame: PS4 performance: game 25.8 fps, emulation speed 100%, frame time 34.7 ms
+[ 125.933711] Core <Info> dynarmic/backend/x64/block_of_code.cpp:372:PS4LogStats: PS4 JIT 0x300014000: 170000 blocks, translate 2791 ms, optimize 2275 ms, emit 15985 ms (mprotect 2719 ms), 2 cache clears, 104618 ms since cache start
+[ 126.414286] Render.Vulkan <Warning> video_core/vulkan_common/vulkan_memory_allocator.cpp:269:PS4Reclaim: PS4 memory reclaim (allocation failed): largest free direct block 180544 -> 180352 KiB
+[ 126.420277] Render.Vulkan <Warning> video_core/vulkan_common/vulkan_memory_allocator.cpp:269:PS4Reclaim: PS4 memory reclaim (allocation failed): largest free direct block 180352 -> 180352 KiB
+[ 127.026197] Render.Vulkan <Info> video_core/renderer_vulkan/vk_staging_buffer_pool.cpp:182:TickFrame: PS4 GPU memory: staging buffers 37 MiB, largest free direct block 127 MiB
+[ 128.419857] Render.Vulkan <Warning> video_core/vulkan_common/vulkan_memory_allocator.cpp:269:PS4Reclaim: PS4 memory reclaim (allocation failed): largest free direct block 90688 -> 90688 KiB
+[ 130.317235] Core <Info> dynarmic/backend/x64/block_of_code.cpp:372:PS4LogStats: PS4 JIT 0x304018000: 60000 blocks, translate 674 ms, optimize 813 ms, emit 6125 ms (mprotect 1115 ms), 1 cache clears, 108902 ms since cache start
+[ 130.817877] Core <Info> dynarmic/backend/x64/block_of_code.cpp:372:PS4LogStats: PS4 JIT 0x30801c000: 45000 blocks, translate 532 ms, optimize 645 ms, emit 5195 ms (mprotect 1187 ms), 1 cache clears, 109304 ms since cache start
+[ 135.576832] Frontend <Info> yuzu_ps4/main.cpp:606:RunGame: PS4 progress: composites=1726, flips=1726, audio buffers=3948, pad=true, stage=waiting for next guest display, overflow heap=268 MiB, memory callbacks=6071355
+[ 135.578102] HW.Memory <Info> ./common/ps4_diagnostics.h:64:LogDirectMemory: PS4 heartbeat: direct memory query=0x0, largest free block=90688 KiB
+[ 135.579186] Frontend <Info> yuzu_ps4/main.cpp:610:RunGame: PS4 performance: game 18.2 fps, emulation speed 100%, frame time 92.7 ms
+[ 136.283419] Render.Vulkan <Info> video_core/renderer_vulkan/vk_staging_buffer_pool.cpp:182:TickFrame: PS4 GPU memory: staging buffers 0 MiB, largest free direct block 88 MiB
+[ 137.690765] Core <Info> dynarmic/backend/x64/block_of_code.cpp:372:PS4LogStats: PS4 JIT 0x300014000: 175000 blocks, translate 2863 ms, optimize 2362 ms, emit 16718 ms (mprotect 3005 ms), 2 cache clears, 116375 ms since cache start
+[ 140.945851] Core <Info> dynarmic/backend/x64/block_of_code.cpp:372:PS4LogStats: PS4 JIT 0x300014000: 180000 blocks, translate 2919 ms, optimize 2427 ms, emit 17188 ms (mprotect 3087 ms), 2 cache clears, 119630 ms since cache start
+[ 142.019325] Core <Info> dynarmic/backend/x64/block_of_code.cpp:372:PS4LogStats: PS4 JIT 0x300014000: 185000 blocks, translate 2969 ms, optimize 2483 ms, emit 17594 ms (mprotect 3160 ms), 2 cache clears, 120704 ms since cache start
+[ 142.907307] Core <Info> dynarmic/backend/x64/block_of_code.cpp:372:PS4LogStats: PS4 JIT 0x300014000: 190000 blocks, translate 3018 ms, optimize 2540 ms, emit 17999 ms (mprotect 3231 ms), 2 cache clears, 121592 ms since cache start
+[ 144.004471] Render.Vulkan <Warning> video_core/vulkan_common/vulkan_memory_allocator.cpp:269:PS4Reclaim: PS4 memory reclaim (low memory): largest free direct block 42560 -> 42560 KiB
+[ 144.200438] Core <Info> dynarmic/backend/x64/block_of_code.cpp:372:PS4LogStats: PS4 JIT 0x30801c000: 50000 blocks, translate 589 ms, optimize 712 ms, emit 5693 ms (mprotect 1278 ms), 1 cache clears, 122686 ms since cache start
+[ 145.587822] Frontend <Info> yuzu_ps4/main.cpp:606:RunGame: PS4 progress: composites=1862, flips=1862, audio buffers=4417, pad=true, stage=waiting for next guest display, overflow heap=268 MiB, memory callbacks=6977098
+[ 145.589063] HW.Memory <Info> ./common/ps4_diagnostics.h:64:LogDirectMemory: PS4 heartbeat: direct memory query=0x0, largest free block=112896 KiB
+[ 145.590122] Frontend <Info> yuzu_ps4/main.cpp:610:RunGame: PS4 performance: game 13.1 fps, emulation speed 100%, frame time 73.8 ms
+[ 146.267403] Render.Vulkan <Info> video_core/renderer_vulkan/vk_staging_buffer_pool.cpp:182:TickFrame: PS4 GPU memory: staging buffers 0 MiB, largest free direct block 110 MiB
+[ 148.229487] Core <Info> dynarmic/backend/x64/block_of_code.cpp:372:PS4LogStats: PS4 JIT 0x300014000: 195000 blocks, translate 3085 ms, optimize 2623 ms, emit 18605 ms (mprotect 3327 ms), 2 cache clears, 126914 ms since cache start
+[ 152.910797] Core <Info> dynarmic/backend/x64/block_of_code.cpp:372:PS4LogStats: PS4 JIT 0x304018000: 65000 blocks, translate 734 ms, optimize 881 ms, emit 6632 ms (mprotect 1205 ms), 1 cache clears, 131496 ms since cache start
+[ 155.592798] Frontend <Info> yuzu_ps4/main.cpp:606:RunGame: PS4 progress: composites=2162, flips=2162, audio buffers=4886, pad=true, stage=waiting for next guest display, overflow heap=268 MiB, memory callbacks=8395523
+[ 155.630042] HW.Memory <Info> ./common/ps4_diagnostics.h:64:LogDirectMemory: PS4 heartbeat: direct memory query=0x0, largest free block=112896 KiB
+[ 155.631091] Frontend <Info> yuzu_ps4/main.cpp:610:RunGame: PS4 performance: game 21.8 fps, emulation speed 100%, frame time 33.3 ms
+[ 156.267433] Render.Vulkan <Info> video_core/renderer_vulkan/vk_staging_buffer_pool.cpp:182:TickFrame: PS4 GPU memory: staging buffers 0 MiB, largest free direct block 110 MiB
+[ 157.097268] Core <Info> dynarmic/backend/x64/block_of_code.cpp:372:PS4LogStats: PS4 JIT 0x300014000: 200000 blocks, translate 3152 ms, optimize 2702 ms, emit 19180 ms (mprotect 3421 ms), 2 cache clears, 135782 ms since cache start
+[ 159.671910] Core <Info> dynarmic/backend/x64/block_of_code.cpp:372:PS4LogStats: PS4 JIT 0x30801c000: 55000 blocks, translate 648 ms, optimize 782 ms, emit 6200 ms (mprotect 1377 ms), 1 cache clears, 138158 ms since cache start
+[ 165.633843] Frontend <Info> yuzu_ps4/main.cpp:606:RunGame: PS4 progress: composites=2439, flips=2439, audio buffers=5356, pad=true, stage=waiting for next guest display, overflow heap=268 MiB, memory callbacks=9941412
+[ 165.635126] HW.Memory <Info> ./common/ps4_diagnostics.h:64:LogDirectMemory: PS4 heartbeat: direct memory query=0x0, largest free block=113600 KiB
+[ 165.636210] Frontend <Info> yuzu_ps4/main.cpp:610:RunGame: PS4 performance: game 28.8 fps, emulation speed 100%, frame time 36.3 ms
+[ 166.283513] Render.Vulkan <Info> video_core/renderer_vulkan/vk_staging_buffer_pool.cpp:182:TickFrame: PS4 GPU memory: staging buffers 0 MiB, largest free direct block 110 MiB
+[ 170.214536] Core <Info> dynarmic/backend/x64/block_of_code.cpp:372:PS4LogStats: PS4 JIT 0x30801c000: 60000 blocks, translate 713 ms, optimize 853 ms, emit 6830 ms (mprotect 1680 ms), 1 cache clears, 148700 ms since cache start
+[ 171.152453] Core <Info> dynarmic/backend/x64/block_of_code.cpp:372:PS4LogStats: PS4 JIT 0x304018000: 70000 blocks, translate 799 ms, optimize 956 ms, emit 7224 ms (mprotect 1388 ms), 1 cache clears, 149737 ms since cache start
+[ 171.977693] Core <Info> dynarmic/backend/x64/block_of_code.cpp:372:PS4LogStats: PS4 JIT 0x300014000: 205000 blocks, translate 3216 ms, optimize 2775 ms, emit 19987 ms (mprotect 3522 ms), 3 cache clears, 150662 ms since cache start
+[ 172.737735] Core <Info> dynarmic/backend/x64/block_of_code.cpp:372:PS4LogStats: PS4 JIT 0x300014000: 210000 blocks, translate 3278 ms, optimize 2843 ms, emit 20509 ms (mprotect 3614 ms), 3 cache clears, 151422 ms since cache start
+[ 173.586584] Core <Info> dynarmic/backend/x64/block_of_code.cpp:372:PS4LogStats: PS4 JIT 0x300014000: 215000 blocks, translate 3342 ms, optimize 2916 ms, emit 21050 ms (mprotect 3706 ms), 3 cache clears, 152271 ms since cache start
+[ 174.607564] Core <Info> dynarmic/backend/x64/block_of_code.cpp:372:PS4LogStats: PS4 JIT 0x300014000: 220000 blocks, translate 3403 ms, optimize 2982 ms, emit 21530 ms (mprotect 3803 ms), 3 cache clears, 153292 ms since cache start
+[ 175.640952] Frontend <Info> yuzu_ps4/main.cpp:606:RunGame: PS4 progress: composites=2639, flips=2639, audio buffers=5825, pad=true, stage=waiting for next guest display, overflow heap=300 MiB, memory callbacks=11181949
+[ 175.653503] HW.Memory <Info> ./common/ps4_diagnostics.h:64:LogDirectMemory: PS4 heartbeat: direct memory query=0x0, largest free block=113600 KiB
+[ 175.655042] Frontend <Info> yuzu_ps4/main.cpp:610:RunGame: PS4 performance: game 23.8 fps, emulation speed 100%, frame time 49.9 ms
+[ 176.053401] Core <Info> dynarmic/backend/x64/block_of_code.cpp:372:PS4LogStats: PS4 JIT 0x304018000: 75000 blocks, translate 866 ms, optimize 1043 ms, emit 7864 ms (mprotect 1494 ms), 1 cache clears, 154638 ms since cache start
+[ 176.284383] Render.Vulkan <Info> video_core/renderer_vulkan/vk_staging_buffer_pool.cpp:182:TickFrame: PS4 GPU memory: staging buffers 0 MiB, largest free direct block 110 MiB
+[ 180.411451] Core <Info> dynarmic/backend/x64/block_of_code.cpp:372:PS4LogStats: PS4 JIT 0x300014000: 225000 blocks, translate 3474 ms, optimize 3063 ms, emit 22116 ms (mprotect 3913 ms), 3 cache clears, 159096 ms since cache start
+[ 185.060720] Core <Info> dynarmic/backend/x64/block_of_code.cpp:372:PS4LogStats: PS4 JIT 0x300014000: 230000 blocks, translate 3544 ms, optimize 3143 ms, emit 22662 ms (mprotect 4014 ms), 3 cache clears, 163745 ms since cache start
+[ 185.611280] Core <Info> dynarmic/backend/x64/block_of_code.cpp:372:PS4LogStats: PS4 JIT 0x30801c000: 65000 blocks, translate 775 ms, optimize 928 ms, emit 7396 ms (mprotect 1790 ms), 1 cache clears, 164097 ms since cache start
+[ 185.659938] Frontend <Info> yuzu_ps4/main.cpp:606:RunGame: PS4 progress: composites=2938, flips=2938, audio buffers=6295, pad=true, stage=waiting for next guest display, overflow heap=300 MiB, memory callbacks=12879891
+[ 185.661327] HW.Memory <Info> ./common/ps4_diagnostics.h:64:LogDirectMemory: PS4 heartbeat: direct memory query=0x0, largest free block=113600 KiB
+[ 185.662655] Frontend <Info> yuzu_ps4/main.cpp:610:RunGame: PS4 performance: game 24.9 fps, emulation speed 100%, frame time 33.6 ms
+[ 186.285022] Render.Vulkan <Info> video_core/renderer_vulkan/vk_staging_buffer_pool.cpp:182:TickFrame: PS4 GPU memory: staging buffers 0 MiB, largest free direct block 110 MiB
+[ 187.068239] Core <Info> dynarmic/backend/x64/block_of_code.cpp:372:PS4LogStats: PS4 JIT 0x304018000: 80000 blocks, translate 930 ms, optimize 1123 ms, emit 8460 ms (mprotect 1603 ms), 1 cache clears, 165653 ms since cache start
+[ 187.832384] Core <Info> dynarmic/backend/x64/block_of_code.cpp:372:PS4LogStats: PS4 JIT 0x300014000: 235000 blocks, translate 3609 ms, optimize 3221 ms, emit 23217 ms (mprotect 4112 ms), 3 cache clears, 166517 ms since cache start
+[ 190.082901] Core <Info> dynarmic/backend/x64/block_of_code.cpp:372:PS4LogStats: PS4 JIT 0x30801c000: 70000 blocks, translate 838 ms, optimize 1009 ms, emit 8014 ms (mprotect 1905 ms), 1 cache clears, 168569 ms since cache start
+[ 190.164129] Core <Info> dynarmic/backend/x64/block_of_code.cpp:372:PS4LogStats: PS4 JIT 0x300014000: 240000 blocks, translate 3671 ms, optimize 3297 ms, emit 23755 ms (mprotect 4211 ms), 3 cache clears, 168849 ms since cache start
+[ 193.811222] Core <Info> dynarmic/backend/x64/block_of_code.cpp:372:PS4LogStats: PS4 JIT 0x300014000: 245000 blocks, translate 3733 ms, optimize 3368 ms, emit 24270 ms (mprotect 4312 ms), 3 cache clears, 172496 ms since cache start
+[ 195.665920] Frontend <Info> yuzu_ps4/main.cpp:606:RunGame: PS4 progress: composites=3191, flips=3191, audio buffers=6764, pad=true, stage=waiting for next guest display, overflow heap=300 MiB, memory callbacks=14389601
+[ 195.704046] HW.Memory <Info> ./common/ps4_diagnostics.h:64:LogDirectMemory: PS4 heartbeat: direct memory query=0x0, largest free block=113600 KiB
+[ 195.705207] Frontend <Info> yuzu_ps4/main.cpp:610:RunGame: PS4 performance: game 27.5 fps, emulation speed 100%, frame time 37.7 ms
+[ 196.081642] Core <Info> dynarmic/backend/x64/block_of_code.cpp:372:PS4LogStats: PS4 JIT 0x300014000: 250000 blocks, translate 3793 ms, optimize 3438 ms, emit 24790 ms (mprotect 4401 ms), 3 cache clears, 174766 ms since cache start
+[ 196.157819] Core <Info> dynarmic/backend/x64/block_of_code.cpp:372:PS4LogStats: PS4 JIT 0x304018000: 85000 blocks, translate 994 ms, optimize 1203 ms, emit 9052 ms (mprotect 1714 ms), 1 cache clears, 174743 ms since cache start
+[ 197.099820] Core <Info> dynarmic/backend/x64/block_of_code.cpp:372:PS4LogStats: PS4 JIT 0x300014000: 255000 blocks, translate 3849 ms, optimize 3503 ms, emit 25271 ms (mprotect 4492 ms), 3 cache clears, 175784 ms since cache start
+[ 197.894074] Render.Vulkan <Warning> video_core/vulkan_common/vulkan_memory_allocator.cpp:269:PS4Reclaim: PS4 memory reclaim (allocation failed): largest free direct block 55744 -> 55744 KiB
+[ 197.928457] Render.Vulkan <Warning> video_core/vulkan_common/vulkan_memory_allocator.cpp:269:PS4Reclaim: PS4 memory reclaim (low memory): largest free direct block 55744 -> 68224 KiB
+[ 197.956611] Core <Info> dynarmic/backend/x64/block_of_code.cpp:372:PS4LogStats: PS4 JIT 0x300014000: 260000 blocks, translate 3910 ms, optimize 3574 ms, emit 25785 ms (mprotect 4586 ms), 3 cache clears, 176641 ms since cache start
+[ 198.085173] Render.Vulkan <Warning> video_core/vulkan_common/vulkan_memory_allocator.cpp:269:PS4Reclaim: PS4 memory reclaim (allocation failed): largest free direct block 55744 -> 55744 KiB
+[ 198.129217] Render.Vulkan <Warning> video_core/vulkan_common/vulkan_memory_allocator.cpp:269:PS4Reclaim: PS4 memory reclaim (allocation failed): largest free direct block 55744 -> 68224 KiB
+[ 198.519682] Render.Vulkan <Warning> video_core/vulkan_common/vulkan_memory_allocator.cpp:269:PS4Reclaim: PS4 memory reclaim (low memory): largest free direct block 35200 -> 35200 KiB
+[ 198.824900] Render.Vulkan <Warning> video_core/vulkan_common/vulkan_memory_allocator.cpp:269:PS4Reclaim: PS4 memory reclaim (low memory): largest free direct block 25792 -> 32896 KiB
+[ 198.963926] Render.Vulkan <Warning> video_core/vulkan_common/vulkan_memory_allocator.cpp:269:PS4Reclaim: PS4 memory reclaim (low memory): largest free direct block 32896 -> 32896 KiB
